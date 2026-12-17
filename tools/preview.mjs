@@ -41,7 +41,8 @@ const server = createServer(async (req, res) => {
 const base = `http://localhost:${server.address().port}`;
 
 await mkdir(outDir, { recursive: true });
-const browser = await chromium.launch();
+// CHROMIUM_PATH lets you use an existing Chrome/Chromium instead of Playwright's download.
+const browser = await chromium.launch(process.env.CHROMIUM_PATH ? { executablePath: process.env.CHROMIUM_PATH } : {});
 const rows = [];
 for (const page of pages) {
   const slug = page.replace(/\W+/g, '_').replace(/^_|_$/g, '') || 'home';

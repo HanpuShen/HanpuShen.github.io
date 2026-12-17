@@ -24,7 +24,8 @@ See README.md for the file map (bio, news, research interests, navigation, style
 - Only put Drive material on the site that Hanpu picked; skip anything tied to unpublished research.
 - Research interests section is hidden until Hanpu provides the text (`_data/research.yml` is empty).
 - Hanpu prefers a short, plain bio — don't write long or elaborate About text.
-- Only published papers go on the site; do not list under-review / in-submission papers.
+- Only accepted/published papers go in Publications; do not list under-review work unless Hanpu asks.
+  SNARL (ICLR 2027) is listed without a paper link for now — add `paperurl` only when Hanpu gives one.
 - CV is a PDF at `files/Hanpu_Shen_CV.pdf` (nav links to it; /cv/ redirects there). It is a website version of
   Hanpu's Drive CV with the phone number and under-review papers removed — keep it that way when updating.
 - Publications link straight to the real paper (`paperurl` in `_publications/*.md`: OpenReview/arXiv);
